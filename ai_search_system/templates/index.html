@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<body>
+<h2>Upload File</h2>
+<form method="post" enctype="multipart/form-data">
+  <input type="file" name="file">
+  <button>Upload</button>
+</form>
+
+<h2>Scrape Web</h2>
+<form method="post">
+  <input name="url" placeholder="https://example.com">
+  <button>Scrape</button>
+</form>
+
+<h2>Search</h2>
+<form method="post">
+  <input name="query">
+  <label><input type="checkbox" name="filename_only"> Filename only</label>
+  <button>Search</button>
+</form>
+
+<hr>
+{% for r in results %}
+<b>{{r.filename}}</b> ({{r.source}}) – {{r.confidence}}<br>
+<pre>{{r.snippet}}</pre>
+<hr>
+{% endfor %}
+</body>
+</html>
