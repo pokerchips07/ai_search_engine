@@ -1,2 +1,4 @@
 # ai_search_engine
-Below is a complete, integrated upgrade that adds:  ✅ Web GUI ✅ File indexing (PDF / TXT / DOCX / CSV / JSON) ✅ Web scraping with spiders ✅ Semantic search (FAISS + embeddings) ✅ Keyword + filename-only search ✅ SQLite (source of truth) ✅ CSV / JSON mirrors ✅ Stewardship preserved (no lying, no silent failures)
+A short and simple permissive license with conditions only requiring preservation of copyright and 
+license notices. Licensed works, modifications, and larger works may be distributed under different
+terms and without source code.
